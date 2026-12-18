@@ -1,1 +1,1 @@
-# rudydiallo.github.io.
+# rudydiallo.github.io
