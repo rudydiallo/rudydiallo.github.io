@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rudy Diallo – Technicien support informatique N1/N2</title>
+<meta name="claude:search" content="Site portfolio d’un technicien support informatique N1/N2 en reconversion depuis la fibre optique. Sections : à propos, parcours, domaines d’expertise, compétences techniques et contact. Une ligne verticale jaune et bleue relie les étapes du parcours. Aussi appelé CV en ligne.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Public+Sans:wght@400;600&display=swap">
+<style>
+:root{--ink:#14212B;--muted:#4E5D68;--paper:#F5F7F6;--line:#D6DFE2;--teal:#0F4C5C;--fibre:#E8B820;--chip:#E6EEF0;
+ box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#E6EEF0;--muted:#A2B3BC;--paper:#0E171C;--line:#25343C;--teal:#6FBFD0;--fibre:#F2C230;--chip:#17252C;color-scheme:dark}}
+:root[data-theme="dark"]{--ink:#E6EEF0;--muted:#A2B3BC;--paper:#0E171C;--line:#25343C;--teal:#6FBFD0;--fibre:#F2C230;--chip:#17252C;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.05rem/1.65 "Public Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.4rem}
+h1,h2,h3{font-family:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:var(--teal);text-underline-offset:.2em}
+a:focus-visible{outline:3px solid var(--fibre);outline-offset:3px;border-radius:2px}
+.hero{padding:4rem 0 2.6rem}
+.status{display:inline-flex;align-items:center;gap:.6rem;margin:0 0 1.5rem;padding:.35rem .8rem;border:1px solid var(--line);border-radius:99px;font-size:.92rem;color:var(--muted)}
+.dot{width:.6rem;height:.6rem;border-radius:50%;background:var(--fibre)}
+h1{font-size:clamp(2.8rem,9vw,5.4rem);font-weight:700;letter-spacing:-.025em}
+.role{margin:1rem 0 .2rem;font-size:1.45rem;font-weight:600;font-family:"Bricolage Grotesque",sans-serif}
+.where-now{margin:0 0 1.6rem;color:var(--muted)}
+nav ul{display:flex;flex-wrap:wrap;gap:.5rem 1.6rem;margin:0;padding:0;list-style:none;font-weight:600}
+.row{display:grid;grid-template-columns:11rem 1fr;gap:2rem;padding:2.4rem 0;border-top:1px solid var(--line)}
+h2{font-size:1.2rem;font-weight:700;color:var(--teal)}
+h3{font-size:1.25rem;font-weight:700}
+.sub{margin:0 0 1.2rem;font-size:1.05rem;color:var(--muted);font-family:"Bricolage Grotesque",sans-serif;font-weight:500}
+.about{display:grid;grid-template-columns:1fr 1.25fr;gap:2.4rem;align-items:start}
+.about p{margin:0 0 1rem;max-width:38rem}
+.fiche{margin:0;display:grid;grid-template-columns:8.2rem 1fr;gap:.7rem 1rem;padding:1.3rem;border:1px solid var(--line);border-radius:6px}
+.fiche dt{color:var(--muted);font-size:.95rem}
+.fiche dd{margin:0;font-weight:600}
+.path{position:relative;padding-left:2rem;margin-bottom:2.2rem}
+.path::before{content:"";position:absolute;left:.3rem;top:.5rem;bottom:.5rem;width:4px;border-radius:2px;background:linear-gradient(var(--fibre),var(--teal))}
+.path::after{content:"";position:absolute;left:.3rem;top:0;width:4px;height:4rem;border-radius:2px;background:linear-gradient(transparent,var(--paper),transparent);opacity:0;animation:pulse 3s ease-in-out .4s 1}
+@keyframes pulse{0%{top:0;opacity:0}20%{opacity:.9}100%{top:calc(100% - 4rem);opacity:0}}
+.job{position:relative;margin-bottom:2rem}
+.job::before{content:"";position:absolute;left:-2.05rem;top:.4rem;width:.9rem;height:.9rem;border-radius:50%;background:var(--paper);border:3px solid var(--teal)}
+.where{margin:.3rem 0 0;font-weight:600}
+.when{margin:0 0 .7rem;color:var(--muted);font-size:.95rem}
+ul.tasks{margin:0;padding-left:1.1rem;max-width:40rem}
+ul.tasks li{margin-bottom:.35rem}
+.older h3{font-size:1.05rem}
+.older .job{margin-bottom:1.1rem}
+.older .when{margin-bottom:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.grid div{padding:1.2rem 1.3rem;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.grid h3{font-size:1.1rem;margin-bottom:.4rem}
+.grid p{margin:0;color:var(--muted);font-size:.98rem;line-height:1.55}
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin:0;padding:0;list-style:none}
+.chips li{padding:.35rem .85rem;border-radius:99px;background:var(--chip);font-size:.98rem}
+.contact p{margin:0 0 1rem;max-width:36rem}
+.mail{display:inline-block;padding:.8rem 1.3rem;border-radius:6px;background:var(--teal);color:var(--paper);font-weight:600;text-decoration:none}
+.mail:hover{background:var(--ink)}
+.tel{margin-left:1.2rem;font-weight:600}
+footer{padding:1.8rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+@media (max-width:760px){.row{grid-template-columns:1fr;gap:1.1rem}.about{grid-template-columns:1fr}.hero{padding-top:2.6rem}.tel{display:block;margin:1rem 0 0}}
+@media (prefers-reduced-motion:reduce){.path::after{animation:none}html{scroll-behavior:auto}}
+@media print{:root{--paper:#fff;--ink:#000;--muted:#333}body{font-size:10.5pt}.hero{padding:0 0 1rem}.row{padding:1rem 0;break-inside:avoid}.path::after{display:none}nav{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+  <p class="status"><span class="dot" aria-hidden="true"></span>Disponible à partir de janvier 2027</p>
+  <h1>Rudy Diallo</h1>
+  <p class="role">Technicien support informatique N1/N2</p>
+  <p class="where-now">Immersion en cours à l’Institut Gustave Roussy, Villejuif</p>
+  <nav aria-label="Sections"><ul>
+    <li><a href="#a-propos">À propos</a></li><li><a href="#parcours">Parcours</a></li><li><a href="#expertise">Expertise</a></li><li><a href="#competences">Compétences</a></li><li><a href="#contact">Contact</a></li>
+  </ul></nav>
+</header>
+
+<main>
+<section class="row" id="a-propos" aria-labelledby="t-apropos">
+  <h2 id="t-apropos">À propos</h2>
+  <div class="about">
+    <dl class="fiche">
+      <dt>Nom</dt><dd>Rudy Diallo</dd>
+      <dt>Poste</dt><dd>Technicien support informatique N1/N2</dd>
+      <dt>Immersion</dt><dd>Institut Gustave Roussy (DTNSI)</dd>
+      <dt>Disponibilité</dt><dd>À partir de janvier 2027</dd>
+      <dt>Téléphone</dt><dd><a href="tel:+33661538054">06 61 53 80 54</a></dd>
+      <dt>E-mail</dt><dd><a href="mailto:rudy.diallo@hotmail.fr">rudy.diallo@hotmail.fr</a></dd>
+      <dt>Lieu</dt><dd>Aulnay-sous-Bois, permis B</dd>
+      <dt>Langues</dt><dd>Français, anglais B2, espagnol courant</dd>
+    </dl>
+    <div>
+      <p>Technicien support informatique en reconversion depuis les télécoms. Quatre ans d’interventions terrain auprès de grands comptes et d’administrations, dont des dirigeants, m’ont appris le diagnostic, la rigueur et la relation client.</p>
+      <p>Je suis aujourd’hui en immersion au support de proximité de l’Institut Gustave Roussy : incidents utilisateurs, Active Directory, Windows Server, déploiement de postes. Je prépare un titre RNCP niveau 5 (Bac+2) Technicien Informatique Systèmes et Réseaux, diplôme prévu en 2027.</p>
+      <p>Rigoureux, discret et orienté service.</p>
+    </div>
+  </div>
+</section>
+
+<section class="row" id="parcours" aria-labelledby="t-parcours">
+  <h2 id="t-parcours">Parcours</h2>
+  <div>
+    <p class="sub">Expérience professionnelle</p>
+    <div class="path">
+      <article class="job">
+        <h3>Support IT, immersion professionnelle</h3>
+        <p class="where">Institut Gustave Roussy (DTNSI), Villejuif</p>
+        <p class="when">Novembre 2026 à janvier 2027</p>
+        <ul class="tasks">
+          <li>Traité 8 à 10 tickets par jour : diagnostic et résolution des incidents utilisateurs N1/N2.</li>
+          <li>Migré des postes de Windows 10 vers Windows 11 et intégré au domaine Active Directory.</li>
+          <li>Administré Windows Server, créé et débloqué des comptes Active Directory après vérification d’identité (RGPD).</li>
+          <li>Installé et configuré des postes neufs : tests, transfert des données, validation avec l’utilisateur.</li>
+          <li>Utilisé Tanium, Cisco DNA Center, Mitel et Azure / Entra ID pour diagnostiquer postes, réseau, téléphonie et licences Microsoft 365.</li>
+        </ul>
+      </article>
+      <article class="job">
+        <h3>Technicien fibre optique D3</h3>
+        <p class="where">Tisseo Services (Bouygues Telecom), Paris</p>
+        <p class="when">2022 à 2026</p>
+        <ul class="tasks">
+          <li>Réalisé 4 186 interventions : diagnostic, rétablissement FTTH et mise en conformité FTTO.</li>
+          <li>Configuré des routeurs Cisco pour de grands comptes (Dalkia, Banque de France, EDF, École militaire).</li>
+          <li>Assuré la relation client auprès de dirigeants et d’administrations de l’État, avec rapports d’intervention techniques.</li>
+        </ul>
+      </article>
+      <div class="older">
+        <article class="job"><h3>Agent immobilier</h3><p class="where">Century 21, Les Pavillons-sous-Bois</p><p class="when">2022 à aujourd’hui, négociation et relation client</p></article>
+        <article class="job"><h3>Manager Master Coffee</h3><p class="where">Starbucks Coffee, Paris</p><p class="when">2021 à 2022, management d’équipe</p></article>
+        <article class="job"><h3>Préparateur de commandes</h3><p class="where">Adecco (Geodis, Orlygel, Sofrilog), Orly</p><p class="when">2019 à 2021</p></article>
+        <article class="job"><h3>Employé libre-service</h3><p class="where">Action, Ivry-sur-Seine</p><p class="when">2017 à 2019</p></article>
+      </div>
+    </div>
+    <p class="sub">Formation</p>
+    <div class="path">
+      <article class="job">
+        <h3>Technicien Informatique Systèmes et Réseaux</h3>
+        <p class="where">Bac+2, titre RNCP niveau 5, IPREC, Paris</p>
+        <p class="when">Diplôme prévu en 2027</p>
+      </article>
+      <article class="job" style="margin-bottom:0">
+        <h3>Technicien Fibre FTTH, puis Électrotechnicien</h3>
+        <p class="where">Titres RNCP niveaux 3 et 4</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="row" id="expertise" aria-labelledby="t-expertise">
+  <h2 id="t-expertise">Domaines d’expertise</h2>
+  <div class="grid">
+    <div><h3>Support et ticketing</h3><p>Support N1/N2 et de proximité, ticketing (GLPI, Ivanti), Jira, gestion de parc, déploiement de postes.</p></div>
+    <div><h3>Windows et Active Directory</h3><p>Windows 10/11, Windows Server 2022/2025, comptes et domaine, migrations de postes.</p></div>
+    <div><h3>Réseaux</h3><p>TCP/IP, DNS, DHCP, Cisco, FTTH, FTTO, diagnostic d’incidents réseau.</p></div>
+    <div><h3>Cloud et Microsoft 365</h3><p>Azure / Entra ID, Microsoft 365 : identités et licences.</p></div>
+    <div><h3>Sécurité et confidentialité</h3><p>Vérification d’identité, RGPD, BitLocker, gestion des accès.</p></div>
+    <div><h3>Virtualisation et Linux</h3><p>VMware, Hyper-V, Linux.</p></div>
+  </div>
+</section>
+
+<section class="row" id="competences" aria-labelledby="t-comp">
+  <h2 id="t-comp">Compétences techniques</h2>
+  <ul class="chips">
+    <li>Support N1/N2</li><li>GLPI</li><li>Ivanti</li><li>Jira</li><li>Gestion de parc</li><li>Windows 10/11</li><li>Windows Server 2022/2025</li><li>Active Directory</li><li>Azure / Entra ID</li><li>Microsoft 365</li><li>Linux</li><li>VMware</li><li>Hyper-V</li><li>TCP/IP</li><li>DNS</li><li>DHCP</li><li>Cisco</li><li>FTTH</li><li>FTTO</li><li>Tanium</li><li>Mitel</li><li>RGPD</li>
+  </ul>
+</section>
+
+<section class="row contact" id="contact" aria-labelledby="t-contact">
+  <h2 id="t-contact">Contact</h2>
+  <div>
+    <p>Pour un poste, un entretien ou toute question, contactez-moi par e-mail ou par téléphone.</p>
+    <a class="mail" href="mailto:rudy.diallo@hotmail.fr">rudy.diallo@hotmail.fr</a><a class="tel" href="tel:+33661538054">06 61 53 80 54</a>
+  </div>
+</section>
+</main>
+
+<footer>© 2026 Rudy Diallo, technicien support informatique</footer>
+</div>
+</body>
+</html>
